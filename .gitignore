@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# AWS credentials - NEVER commit these
+*.pem
+.aws/
+
+# Environment variables
+.env
+
+# Docker volumes
+kafka-data/
+zookeeper-data/
+.DS_Store
